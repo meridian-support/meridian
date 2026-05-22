@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Client assets (sensitive — keep locally, do not commit)
+clients/active/*/assets/
+clients/active/*/reports/
+clients/archive/*/assets/
+clients/archive/*/reports/
+
+# Pipeline data (keep locally)
+pipeline/outreach/*.py
+pipeline/outreach/campaigns.json
